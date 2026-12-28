@@ -14,6 +14,8 @@ import json
 import os
 import sys
 
+sys.dont_write_bytecode = True
+
 
 def _audit_state() -> dict[str, int]:
     state = {"depth": 0, "network": 0, "process": 0, "write": 0}
@@ -38,14 +40,20 @@ def _audit_state() -> dict[str, int]:
             return bool(args[2] & (os.O_WRONLY | os.O_RDWR | os.O_CREAT | os.O_APPEND | os.O_TRUNC))
         return False
 
-    def skip_path(args):
-        if not args or not isinstance(args[0], str | bytes | os.PathLike):
+    def is_ignored_path(value):
+        if not isinstance(value, str | bytes | os.PathLike):
             return True
         try:
-            text = os.fsdecode(args[0])
+            text = os.fsdecode(value)
         except TypeError:
             return True
         return text.endswith(".pyc") or "__pycache__" in text or text == os.devnull
+
+    def ignored_path_event(args):
+        path_args = [arg for arg in args if isinstance(arg, str | bytes | os.PathLike)]
+        if not path_args:
+            return False
+        return all(is_ignored_path(arg) for arg in path_args)
 
     def hook(event, args):
         if state["depth"] <= 0:
@@ -54,9 +62,9 @@ def _audit_state() -> dict[str, int]:
             state["network"] += 1
         elif event in proc:
             state["process"] += 1
-        elif event == "open" and write_open(args) and not skip_path(args):
+        elif event == "open" and write_open(args) and not is_ignored_path(args[0]):
             state["write"] += 1
-        elif event in paths:
+        elif event in paths and not ignored_path_event(args):
             state["write"] += 1
 
     sys.addaudithook(hook)
