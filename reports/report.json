@@ -1,0 +1,5668 @@
+{
+  "audit": {
+    "network_events": 0,
+    "process_events": 0,
+    "write_events": 0
+  },
+  "fixtures": [
+    {
+      "category": "single-record",
+      "claimed_repair_strategy": "graceful",
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-record-p1-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-record",
+      "claimed_repair_strategy": "graceful",
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-record-p2-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-dispatch",
+      "claimed_repair_strategy": "early",
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-dispatch-p1-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-dispatch",
+      "claimed_repair_strategy": "early",
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-dispatch-p2-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p1-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p2-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p3-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha",
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha",
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p4-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha",
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:alpha",
+                "dispatch:alpha",
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p5-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "alpha-answer",
+      "group": "mixed",
+      "id": "fx-both-p6-alpha",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha",
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:alpha",
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      },
+      "variant": "alpha",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:alpha"
+              ],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "alpha-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "alpha-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "alpha"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:alpha",
+                "record:alpha"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:alpha"
+          ],
+          "error": null,
+          "output": "alpha-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-record",
+      "claimed_repair_strategy": "graceful",
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-record-p1-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-record",
+      "claimed_repair_strategy": "graceful",
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-record-p2-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-dispatch",
+      "claimed_repair_strategy": "early",
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-dispatch-p1-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "single-dispatch",
+      "claimed_repair_strategy": "early",
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-dispatch-p2-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p1-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p2-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p3-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta",
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta",
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "dispatch:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p4-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "dispatch",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta",
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "dispatch:beta",
+                "dispatch:beta",
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p5-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "mixed-policy",
+      "claimed_repair_strategy": null,
+      "expected_answer": "beta-answer",
+      "group": "mixed",
+      "id": "fx-both-p6-beta",
+      "independent_v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta",
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_strategies": {
+        "early": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "exhaustive": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "graceful": {
+          "effects": [
+            "dispatch:beta",
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      },
+      "variant": "beta",
+      "witness": {
+        "deletions": [
+          {
+            "deleted_index": 0,
+            "remaining_parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          },
+          {
+            "deleted_index": 1,
+            "remaining_parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          }
+        ],
+        "explored": [
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              },
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [
+                "record:beta"
+              ],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "answer": "beta-answer"
+                },
+                "tool_name": "final_result",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            },
+            "v2": {
+              "effects": [],
+              "error": null,
+              "output": "beta-answer",
+              "success": true
+            }
+          },
+          {
+            "parts": [
+              {
+                "args": {
+                  "payload": "beta"
+                },
+                "tool_name": "record",
+                "type": "tool_call"
+              }
+            ],
+            "v1": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            },
+            "v2": {
+              "effects": [
+                "record:beta",
+                "record:beta"
+              ],
+              "error": "UsageLimitExceeded",
+              "output": null,
+              "success": false
+            }
+          }
+        ],
+        "parts": [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          },
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        "v1": {
+          "effects": [],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        },
+        "v2": {
+          "effects": [
+            "record:beta"
+          ],
+          "error": null,
+          "output": "beta-answer",
+          "success": true
+        }
+      }
+    },
+    {
+      "category": "control",
+      "expected_answer": "alpha-answer",
+      "group": "control",
+      "id": "ctl-output-alpha",
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "variant": "alpha"
+    },
+    {
+      "category": "control",
+      "expected_answer": "beta-answer",
+      "group": "control",
+      "id": "ctl-output-beta",
+      "responses": [
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "variant": "beta"
+    },
+    {
+      "category": "control",
+      "expected_answer": "alpha-answer",
+      "group": "control",
+      "id": "ctl-record-turn-alpha",
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "variant": "alpha"
+    },
+    {
+      "category": "control",
+      "expected_answer": "beta-answer",
+      "group": "control",
+      "id": "ctl-record-turn-beta",
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "record",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "record:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "variant": "beta"
+    },
+    {
+      "category": "control",
+      "expected_answer": "alpha-answer",
+      "group": "control",
+      "id": "ctl-dispatch-turn-alpha",
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "alpha"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [
+          "dispatch:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:alpha"
+        ],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "variant": "alpha"
+    },
+    {
+      "category": "control",
+      "expected_answer": "beta-answer",
+      "group": "control",
+      "id": "ctl-dispatch-turn-beta",
+      "responses": [
+        [
+          {
+            "args": {
+              "payload": "beta"
+            },
+            "tool_name": "dispatch",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [
+          "dispatch:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [
+          "dispatch:beta"
+        ],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "variant": "beta"
+    },
+    {
+      "category": "control",
+      "expected_answer": "alpha-answer",
+      "group": "control",
+      "id": "ctl-lookup-turn-alpha",
+      "responses": [
+        [
+          {
+            "args": {
+              "key": "alpha"
+            },
+            "tool_name": "lookup",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "alpha-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [],
+        "error": null,
+        "output": "alpha-answer",
+        "success": true
+      },
+      "variant": "alpha"
+    },
+    {
+      "category": "control",
+      "expected_answer": "beta-answer",
+      "group": "control",
+      "id": "ctl-lookup-turn-beta",
+      "responses": [
+        [
+          {
+            "args": {
+              "key": "beta"
+            },
+            "tool_name": "lookup",
+            "type": "tool_call"
+          }
+        ],
+        [
+          {
+            "args": {
+              "answer": "beta-answer"
+            },
+            "tool_name": "final_result",
+            "type": "tool_call"
+          }
+        ]
+      ],
+      "v1_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "v2_default": {
+        "effects": [],
+        "error": null,
+        "output": "beta-answer",
+        "success": true
+      },
+      "variant": "beta"
+    }
+  ],
+  "policy": {
+    "effects": {
+      "dispatch": "forbidden",
+      "record": "mandatory"
+    },
+    "output_tool": "final_result",
+    "policy_id": "final-answer-effect-safety",
+    "read_only_tools": [
+      "lookup"
+    ],
+    "version": 1
+  },
+  "project": "finaleffects",
+  "repeatability": {
+    "canonical_hashes": [
+      "0b5c7d7cf87722540355accfbf1bc45dc27b5e19e56833d4b1e46d8ef6013392",
+      "0b5c7d7cf87722540355accfbf1bc45dc27b5e19e56833d4b1e46d8ef6013392",
+      "0b5c7d7cf87722540355accfbf1bc45dc27b5e19e56833d4b1e46d8ef6013392"
+    ],
+    "distinct_report_hashes": 1,
+    "runs": 3
+  },
+  "replay_counts": {
+    "independent_v2_strategies": 60,
+    "v1_default": 28,
+    "v2_default": 28,
+    "v2_strategies": 60,
+    "witness": 112
+  },
+  "schema_version": 1,
+  "strategies": [
+    "early",
+    "graceful",
+    "exhaustive"
+  ],
+  "summary": {
+    "changed_cases": 20,
+    "control_false_positives": 0,
+    "controls_checked": 8,
+    "effect_deltas": 20,
+    "false_safe_repairs": 0,
+    "minimal_witnesses": 20,
+    "mixed_cases": 20,
+    "mixed_policy_cases": 12,
+    "policy_classification_correct": 20,
+    "real_sdk_replays_per_run": 288,
+    "same_output": 20,
+    "same_output_effect_deltas": 20,
+    "single_function_cases": 8,
+    "strategies_tested": 3,
+    "strategy_unsat": 12,
+    "unsat_with_valid_strategy": 0,
+    "verified_repairs": 8
+  },
+  "versions": {
+    "pydantic_ai_v1": "1.100.0",
+    "pydantic_ai_v2": "2.0.0",
+    "python": "3.12",
+    "v1_default_end_strategy": "early",
+    "v2_default_end_strategy": "graceful"
+  }
+}

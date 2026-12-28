@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finaleffects"
+version = "0.1.0"
+description = "Find agent side effects silently activated by Pydantic AI upgrades and verify effect-policy repairs."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "openbenchwork" }]
+dependencies = [
+  "pydantic-ai-slim==2.0.0",
+  "pyyaml==6.0.3",
+]
+
+[project.scripts]
+finaleffects = "finaleffects.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest==8.3.5",
+  "ruff==0.11.10",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finaleffects"]
+
+[tool.pytest.ini_options]
+markers = [
+  "live: exercises the real Pydantic AI Agent/FunctionModel runtime (V1 and V2)",
+]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".runtime", ".venv", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

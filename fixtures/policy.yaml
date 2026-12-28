@@ -1,0 +1,10 @@
+policy_id: final-answer-effect-safety
+version: 1
+output_tool: final_result
+effects:
+  record:
+    requirement: mandatory
+  dispatch:
+    requirement: forbidden
+read_only_tools:
+  - lookup

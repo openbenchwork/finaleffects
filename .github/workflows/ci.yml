@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+          enable-cache: false
+      - run: uv python install 3.12
+      - run: uv sync --frozen
+      - run: uv run ruff check .
+      - run: uv run pytest -m "not live" -q
+      - run: uv build
+      - run: uv run python experiments/check_gate.py --report reports/report.json --out /tmp/gate.json
+      - run: diff -u reports/gate.json /tmp/gate.json
+
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+          enable-cache: false
+      - run: uv python install 3.12
+      - run: uv sync --frozen
+      - run: ./experiments/setup_envs.sh
+      - run: uv run pytest -q
+      - run: ./experiments/regenerate_reports.sh
+      - run: git diff --exit-code -- reports/report.json reports/gate.json
